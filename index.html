@@ -60,6 +60,51 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
             <!--Paper List Start-->
+            <!-- AAAI 27 -->
+            <tr onmouseout="mvad_stop()" onmouseover="mvad_start()">
+              <td style="padding:20px;width:25%;vertical-align:middle">
+                <div class="one">
+                  <div class="two" id='mvad_image'>
+                  <img src="images/fami_teaser_2.png" width=100%>
+                  </div>
+                  <img src='images/fami_teaser_1.png' width=100%>
+                </div>
+                <script type="text/javascript">
+                  function mvad_start() {
+                    document.getElementById('mvad_image').style.opacity = "1";
+                  }
+                  function mvad_stop() {
+                    document.getElementById('mvad_image').style.opacity = "0";
+                  }
+                  mvad_stop()
+                </script>
+              </td>
+              <td style="padding:20px;width:75%;vertical-align:middle">
+                <a href=" https://sail.hanyang.ac.kr/ ">
+                  <span class="papertitle">Learning What and Where to Trust: Fine-Grained Adaptive Cross-Modal Interaction for Multimodal Industrial Anomaly Detection</span>
+                </a>
+                <br>
+            <strong>Yongho Son*</strong>,
+            Junyeong Yun*,
+                <a href="https://sail.hanyang.ac.kr/members">Je Hyeong Hong</a>
+                <br>
+                <em>Association for the Advancement of Artificial Intelligence (AAAI)</em>, 2027
+                <br>
+                <!--<a href="https://smerf-3d.github.io/">paper</a>
+                
+                /
+                <a href="https://www.youtube.com/watch?v=zhO8iUBpnCc">video</a>
+                /
+                <a href="https://arxiv.org/abs/2312.07541">arXiv</a> -->
+                <p></p>
+                <p>
+                  State-of-the-art multi-modal anomaly detection performance in MVTec-3D and Eyecandies dataset. 
+                  Introduced an adaptive gating fusion module to selectively integrate cross-modal information, coupled with a local deviation-guided refinement module to enhance distinctive defect features.
+                </p>
+              </td>
+            </tr>
+
+
             <!-- PAR mm 26 -->
             <tr onmouseout="mvad_stop()" onmouseover="mvad_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
@@ -80,7 +125,7 @@
                 </script>
               </td>
               <td style="padding:20px;width:75%;vertical-align:middle">
-                <a href=" https://sail.hanyang.ac.kr/ ">
+                <a href="https://arxiv.org/pdf/2611.12477">
                   <span class="papertitle">Perturb, Aggregate then Reconstruct: Consensus Aggregation and Fourier-Attended Multi-Decoders for Reconstruction-based Multi-View Anomaly Detection</span>
                 </a>
                 <br>
