@@ -61,7 +61,7 @@
 
             <!--Paper List Start-->
             <!-- AAAI 27 -->
-            <tr onmouseout="mvad_stop()" onmouseover="mvad_start()">
+            <tr onmouseout="fami_stop()" onmouseover="mvad_start()">
               <td style="padding:20px;width:25%;vertical-align:middle">
                 <div class="one"> 
                   <div class="two" id='fami_image'> <!-- chgd cls name! -->
@@ -70,13 +70,13 @@
                   <img src='images/fami_teaser_1.png' width=100%>
                 </div>
                 <script type="text/javascript">
-                  function mvad_start() {
+                  function fami_start() {
                     document.getElementById('fami_image').style.opacity = "1";
                   }
-                  function mvad_stop() {
+                  function fami_stop() {
                     document.getElementById('fami_image').style.opacity = "0";
                   }
-                  mvad_stop()
+                  fami_stop()
                 </script>
               </td>
               <td style="padding:20px;width:75%;vertical-align:middle">
